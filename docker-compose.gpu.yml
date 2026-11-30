@@ -1,0 +1,13 @@
+# GPU override: docker compose -f docker-compose.yml -f docker-compose.gpu.yml up
+# Needs the NVIDIA Container Toolkit on the host.
+services:
+  api:
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]
+  worker:
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]

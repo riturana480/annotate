@@ -1,0 +1,80 @@
+{
+ "images_compared": 197,
+ "precision": 0.6306818181818182,
+ "recall": 0.42857142857142855,
+ "mean_mask_iou_matched": 0.8629134516013152,
+ "median_mask_iou_matched": 0.9083723346683241,
+ "class_agreement": 0.8378378378378378,
+ "labels_from_unedited_suggestions": 0.19318181818181818,
+ "label_sources": {
+  "zero_shot": 68,
+  "sam": 284
+ },
+ "note": "TACO labels everything in its taxonomy; objects outside our 6 classes are not in either file.",
+ "recall_by_taco_class": {
+  "bottle": {
+   "recall": 0.6344086021505376,
+   "taco_objects": 93
+  },
+  "bottle cap": {
+   "recall": 0.23529411764705882,
+   "taco_objects": 51
+  },
+  "can": {
+   "recall": 0.6190476190476191,
+   "taco_objects": 63
+  },
+  "carton": {
+   "recall": 0.7073170731707317,
+   "taco_objects": 41
+  },
+  "cigarette": {
+   "recall": 0.05504587155963303,
+   "taco_objects": 109
+  },
+  "plastic bag & wrapper": {
+   "recall": 0.4782608695652174,
+   "taco_objects": 161
+  }
+ },
+ "precision_by_our_class": {
+  "bottle": {
+   "precision": 0.7702702702702703,
+   "our_labels": 74
+  },
+  "bottle cap": {
+   "precision": 0.6190476190476191,
+   "our_labels": 21
+  },
+  "can": {
+   "precision": 0.8378378378378378,
+   "our_labels": 37
+  },
+  "carton": {
+   "precision": 0.4166666666666667,
+   "our_labels": 36
+  },
+  "cigarette": {
+   "precision": 0.35294117647058826,
+   "our_labels": 17
+  },
+  "plastic bag & wrapper": {
+   "precision": 0.5988023952095808,
+   "our_labels": 167
+  }
+ },
+ "recall_by_size": {
+  "large": {
+   "recall": 0.7889908256880734,
+   "taco_objects": 218
+  },
+  "medium": {
+   "recall": 0.31724137931034485,
+   "taco_objects": 145
+  },
+  "small": {
+   "recall": 0.025806451612903226,
+   "taco_objects": 155
+  }
+ }
+}

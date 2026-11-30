@@ -1,0 +1,62 @@
+[
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 1,
+  "seed": 0,
+  "ap_text": 0.317,
+  "ap_examples": 0.4369,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.3836420994585255
+ },
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 3,
+  "seed": 0,
+  "ap_text": 0.2471,
+  "ap_examples": 0.6154,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.49922917464791877
+ },
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 10,
+  "seed": 0,
+  "ap_text": 0.2992,
+  "ap_examples": 0.6429,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.5700797726134442
+ },
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 1,
+  "seed": 1,
+  "ap_text": 0.4753,
+  "ap_examples": 0.5267,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.5862502918832331
+ },
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 3,
+  "seed": 1,
+  "ap_text": 0.2566,
+  "ap_examples": 0.3235,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.346657323934261
+ },
+ {
+  "model": "yoloe-26s-seg_tiles2",
+  "k": 10,
+  "seed": 1,
+  "ap_text": 0.2643,
+  "ap_examples": 0.5728,
+  "n_checked": 12,
+  "mode": "examples",
+  "auto_mask_map50": 0.49673140696366697
+ }
+]

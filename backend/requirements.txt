@@ -1,0 +1,18 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+sqlalchemy==2.0.*
+psycopg[binary]==3.2.*
+python-multipart==0.0.*
+pillow>=10.4
+numpy>=1.26
+opencv-python-headless>=4.10
+pycocotools==2.0.*
+scipy>=1.11
+pydicom>=2.4
+pyyaml>=6.0
+# models: SAM 3 / SAM 2.1 / YOLOE-26 / YOLO26 (all through Ultralytics; version pinned for reproducibility)
+ultralytics==8.4.218
+torch>=2.4
+torchvision>=0.19
+# text encoder for YOLOE text prompts, installed up front instead of at first use
+clip @ git+https://github.com/ultralytics/CLIP.git

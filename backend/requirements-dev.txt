@@ -1,0 +1,14 @@
+# lightweight set for tests and the "lite" backend (no torch)
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pillow
+numpy
+opencv-python-headless
+pycocotools
+scipy
+httpx
+pytest
+pydicom
+pyyaml

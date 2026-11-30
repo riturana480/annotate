@@ -1,0 +1,74 @@
+# One command: `docker compose up`  ->  http://localhost:8000
+# Works on any machine (CPU). With an NVIDIA GPU:  docker compose -f docker-compose.yml -f docker-compose.gpu.yml up
+name: labelloop
+
+x-app: &app
+  build: .
+  environment: &env
+    LL_DATABASE_URL: postgresql+psycopg://labelloop:labelloop@db:5432/labelloop
+    LL_ML_BACKEND: ${LL_ML_BACKEND:-ultralytics}
+    LL_DEVICE: ${LL_DEVICE:-auto}
+    LL_AUTO_TRAIN_EVERY: ${LL_AUTO_TRAIN_EVERY:-25}
+    # model choices; override in a .env file next to this one (see README, small GPUs)
+    LL_ZERO_SHOT_MODEL: ${LL_ZERO_SHOT_MODEL:-auto}
+    LL_SAM_MODEL: ${LL_SAM_MODEL:-auto}
+    LL_LEARNER_BASE: ${LL_LEARNER_BASE:-auto}
+    LL_LEARNER_IMGSZ: ${LL_LEARNER_IMGSZ:-960}
+    LL_LEARNER_EPOCHS: ${LL_LEARNER_EPOCHS:-60}
+    LL_LEARNER_BATCH: ${LL_LEARNER_BATCH:-0}
+    LL_SAM_REFINE: ${LL_SAM_REFINE:-1}
+    LL_SAM_ZOOM: ${LL_SAM_ZOOM:-1}
+    LL_TILES: ${LL_TILES:-2}
+    LL_LEARNER_MODE: ${LL_LEARNER_MODE:-auto}
+    LL_LINEAR_BASE: ${LL_LINEAR_BASE:-yoloe-26s-seg.pt}
+    LL_EXEMPLAR_BLEND: ${LL_EXEMPLAR_BLEND:-0.5}
+    LL_DISCOVERY_MODEL: ${LL_DISCOVERY_MODEL:-yoloe-26s-seg-pf.pt}
+    LL_LEARNER_LR0: ${LL_LEARNER_LR0:-0}
+  volumes:
+    - labelloop-data:/data
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: labelloop
+      POSTGRES_PASSWORD: labelloop
+      POSTGRES_DB: labelloop
+    volumes:
+      - labelloop-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U labelloop"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    <<: *app
+    ports:
+      - "${LL_PORT:-8000}:8000"
+    environment:
+      <<: *env
+      LL_WARMUP: "1"
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  worker:
+    <<: *app
+    command: ["sh", "-c", "mkdir -p /data/weights && cd /data/weights && python -m app.worker"]
+    working_dir: /app
+    environment:
+      <<: *env
+      PYTHONPATH: /app
+    shm_size: "2gb"   # PyTorch data loaders need shared memory for training
+
+volumes:
+  labelloop-data:
+  labelloop-db:

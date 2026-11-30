@@ -1,0 +1,165 @@
+{
+ "n_images": 50,
+ "conf": 0.1,
+ "segmenter": "sam2.1_s.pt",
+ "zoom": true,
+ "by_tau": {
+  "0.85": {
+   "assisted:fewshot_yoloe-26s-seg_tiles2_k3_b0.5_s0": {
+    "n_objects": 114,
+    "actions_per_object": 1.263157894736842,
+    "median_actions": 1.0,
+    "outcomes": {
+     "accepted": 78,
+     "refined": 30,
+     "missed_clicked": 2,
+     "clicked_instead": 4
+    },
+    "saving_vs_manual_polygon": 0.9149940968122786
+   },
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 114,
+    "actions_per_object": 1.2456140350877194,
+    "median_actions": 1.0,
+    "outcomes": {
+     "accepted": 78,
+     "refined": 30,
+     "missed_clicked": 2,
+     "clicked_instead": 4
+    },
+    "saving_vs_manual_polygon": 0.9161747343565525
+   },
+   "click_sam": {
+    "n_objects": 114,
+    "actions_per_object": 2.7280701754385963,
+    "median_actions": 2.0,
+    "outcomes": {
+     "clicked": 114
+    },
+    "saving_vs_manual_polygon": 0.8164108618654073,
+    "NoC": 1.7280701754385965,
+    "failure_rate": 0.0
+   },
+   "manual_box": {
+    "n_objects": 114,
+    "actions_per_object": 3.0,
+    "median_actions": 3.0,
+    "outcomes": {
+     "drawn": 114
+    },
+    "saving_vs_manual_polygon": 0.7981109799291617
+   },
+   "manual_polygon": {
+    "n_objects": 114,
+    "actions_per_object": 14.859649122807017,
+    "median_actions": 15.0,
+    "outcomes": {
+     "drawn": 114
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.8252382369282484,
+    0.8638405021894134,
+    0.8981571546286462,
+    0.9034515607027505,
+    0.9104575935863937,
+    0.9108468426429495,
+    0.9089290023504838,
+    0.9130628429858587,
+    0.914669669765496,
+    0.9162023315205448,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356,
+    0.9198557135857356
+   ]
+  },
+  "0.9": {
+   "assisted:fewshot_yoloe-26s-seg_tiles2_k3_b0.5_s0": {
+    "n_objects": 114,
+    "actions_per_object": 2.456140350877193,
+    "median_actions": 1.0,
+    "outcomes": {
+     "accepted": 46,
+     "refined": 54,
+     "clicked_instead": 8,
+     "fallback_polygon": 4,
+     "missed_clicked": 2
+    },
+    "saving_vs_manual_polygon": 0.8806479113384484
+   },
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 114,
+    "actions_per_object": 2.482456140350877,
+    "median_actions": 1.0,
+    "outcomes": {
+     "accepted": 44,
+     "refined": 57,
+     "clicked_instead": 7,
+     "fallback_polygon": 4,
+     "missed_clicked": 2
+    },
+    "saving_vs_manual_polygon": 0.8793691389599319
+   },
+   "click_sam": {
+    "n_objects": 114,
+    "actions_per_object": 3.991228070175439,
+    "median_actions": 2.0,
+    "outcomes": {
+     "clicked": 109,
+     "fallback_polygon": 5
+    },
+    "saving_vs_manual_polygon": 0.8060528559249787,
+    "NoC": 2.8859649122807016,
+    "failure_rate": 0.043859649122807015
+   },
+   "manual_box": {
+    "n_objects": 114,
+    "actions_per_object": 3.0,
+    "median_actions": 3.0,
+    "outcomes": {
+     "drawn": 114
+    },
+    "saving_vs_manual_polygon": 0.8542199488491049
+   },
+   "manual_polygon": {
+    "n_objects": 114,
+    "actions_per_object": 20.57894736842105,
+    "median_actions": 20.0,
+    "outcomes": {
+     "drawn": 114
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.8252382369282484,
+    0.8453794412121325,
+    0.8957879875201766,
+    0.9074314244742444,
+    0.9189549346572088,
+    0.9134972355560946,
+    0.917303537539818,
+    0.9212543481523194,
+    0.9222881444483848,
+    0.9252150376427549,
+    0.9291459902409048,
+    0.9291912182235845,
+    0.9290192575870219,
+    0.9288794406092734,
+    0.9282065882020429,
+    0.9273959630788602,
+    0.9277819478111704,
+    0.928305839697234,
+    0.9285407168317381,
+    0.9286486511453816
+   ]
+  }
+ }
+}

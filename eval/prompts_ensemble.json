@@ -1,0 +1,8 @@
+{
+  "bottle": "plastic bottle | glass bottle | crushed plastic bottle | bottle lying on the ground",
+  "bottle cap": "bottle cap | plastic bottle cap | metal bottle cap | lid",
+  "can": "drink can | aluminium can | crushed can | soda can",
+  "carton": "drink carton | cardboard box | piece of cardboard | paper cup",
+  "cigarette": "cigarette butt | cigarette | cigarette filter",
+  "plastic bag & wrapper": "plastic bag | snack wrapper | plastic film | crisp packet | candy wrapper"
+}

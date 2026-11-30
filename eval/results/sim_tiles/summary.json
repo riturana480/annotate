@@ -1,0 +1,143 @@
+{
+ "n_images": 150,
+ "conf": 0.1,
+ "segmenter": "sam2.1_s.pt",
+ "zoom": true,
+ "by_tau": {
+  "0.85": {
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 404,
+    "actions_per_object": 3.4306930693069306,
+    "median_actions": 2.0,
+    "outcomes": {
+     "missed_clicked": 188,
+     "accepted": 122,
+     "refined": 18,
+     "missed_fallback": 68,
+     "clicked_instead": 8
+    },
+    "saving_vs_manual_polygon": 0.5085106382978724
+   },
+   "click_sam": {
+    "n_objects": 404,
+    "actions_per_object": 3.863861386138614,
+    "median_actions": 3.0,
+    "outcomes": {
+     "clicked": 336,
+     "fallback_polygon": 68
+    },
+    "saving_vs_manual_polygon": 0.44645390070921986,
+    "NoC": 5.3638613861386135,
+    "failure_rate": 0.16831683168316833
+   },
+   "manual_box": {
+    "n_objects": 404,
+    "actions_per_object": 3.0,
+    "median_actions": 3.0,
+    "outcomes": {
+     "drawn": 404
+    },
+    "saving_vs_manual_polygon": 0.5702127659574467
+   },
+   "manual_polygon": {
+    "n_objects": 404,
+    "actions_per_object": 6.98019801980198,
+    "median_actions": 6.0,
+    "outcomes": {
+     "drawn": 404
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.7171885076721228,
+    0.8125588400016425,
+    0.844571652039819,
+    0.8544817720889153,
+    0.8584126268998643,
+    0.8665310722934806,
+    0.8705098262637553,
+    0.869438914023074,
+    0.8795346463067112,
+    0.8774869133118239,
+    0.8765088754137774,
+    0.8741819264735535,
+    0.8779024363533277,
+    0.8739463812407589,
+    0.8741536373983562,
+    0.8766365227698398,
+    0.8693918789275329,
+    0.8685585166497564,
+    0.8675081757705853,
+    0.8604150269151757
+   ]
+  },
+  "0.9": {
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 404,
+    "actions_per_object": 4.064356435643564,
+    "median_actions": 3.0,
+    "outcomes": {
+     "missed_fallback": 128,
+     "accepted": 101,
+     "missed_clicked": 128,
+     "refined": 36,
+     "clicked_instead": 9,
+     "fallback_polygon": 2
+    },
+    "saving_vs_manual_polygon": 0.48639349390053177
+   },
+   "click_sam": {
+    "n_objects": 404,
+    "actions_per_object": 4.4950495049504955,
+    "median_actions": 4.0,
+    "outcomes": {
+     "fallback_polygon": 130,
+     "clicked": 274
+    },
+    "saving_vs_manual_polygon": 0.43196746950265863,
+    "NoC": 8.25,
+    "failure_rate": 0.3217821782178218
+   },
+   "manual_box": {
+    "n_objects": 404,
+    "actions_per_object": 3.0,
+    "median_actions": 3.0,
+    "outcomes": {
+     "drawn": 404
+    },
+    "saving_vs_manual_polygon": 0.6208945886768846
+   },
+   "manual_polygon": {
+    "n_objects": 404,
+    "actions_per_object": 7.913366336633663,
+    "median_actions": 7.0,
+    "outcomes": {
+     "drawn": 404
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.7171885076721228,
+    0.8107533772512387,
+    0.84223065484525,
+    0.8537161805886333,
+    0.859583433045163,
+    0.8680498984443614,
+    0.8738446752682141,
+    0.8746989551859687,
+    0.882561604713052,
+    0.8775166497606816,
+    0.8770119957100313,
+    0.8740315390442621,
+    0.8793110229383149,
+    0.8734705168312051,
+    0.8714023462775534,
+    0.8753101776396499,
+    0.8674726837744501,
+    0.8657682752122883,
+    0.8655981240045919,
+    0.8585677014628701
+   ]
+  }
+ }
+}

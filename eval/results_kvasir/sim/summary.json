@@ -1,0 +1,170 @@
+{
+ "n_images": 150,
+ "conf": 0.1,
+ "segmenter": "sam2.1_s.pt",
+ "zoom": true,
+ "by_tau": {
+  "0.85": {
+   "assisted:fewshot_yoloe-26s-seg_tiles2_k3_b0.5_s0": {
+    "n_objects": 157,
+    "actions_per_object": 3.031847133757962,
+    "median_actions": 1,
+    "outcomes": {
+     "missed_clicked": 41,
+     "refined": 38,
+     "accepted": 61,
+     "missed_fallback": 4,
+     "clicked_instead": 12,
+     "fallback_polygon": 1
+    },
+    "saving_vs_manual_polygon": 0.6213206046141606
+   },
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 157,
+    "actions_per_object": 3.4394904458598727,
+    "median_actions": 2,
+    "outcomes": {
+     "missed_clicked": 90,
+     "accepted": 44,
+     "missed_fallback": 5,
+     "clicked_instead": 5,
+     "refined": 13
+    },
+    "saving_vs_manual_polygon": 0.5704057279236276
+   },
+   "click_sam": {
+    "n_objects": 157,
+    "actions_per_object": 3.9554140127388533,
+    "median_actions": 3,
+    "outcomes": {
+     "clicked": 152,
+     "fallback_polygon": 5
+    },
+    "saving_vs_manual_polygon": 0.5059665871121719,
+    "NoC": 3.375796178343949,
+    "failure_rate": 0.03184713375796178
+   },
+   "manual_box": {
+    "n_objects": 157,
+    "actions_per_object": 3.0,
+    "median_actions": 3,
+    "outcomes": {
+     "drawn": 157
+    },
+    "saving_vs_manual_polygon": 0.6252983293556086
+   },
+   "manual_polygon": {
+    "n_objects": 157,
+    "actions_per_object": 8.006369426751592,
+    "median_actions": 8,
+    "outcomes": {
+     "drawn": 157
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.6549553664959153,
+    0.7726126578649668,
+    0.8288285315634653,
+    0.8555653108461411,
+    0.8606414315403517,
+    0.8558939982507997,
+    0.8709404646093358,
+    0.8747283328411238,
+    0.8784290167473298,
+    0.8809341818769052,
+    0.8814861885443819,
+    0.8816036999663539,
+    0.8812965451979485,
+    0.8833661758691658,
+    0.8811954690549155,
+    0.8850255187725706,
+    0.8857998493861279,
+    0.8862669903796839,
+    0.8831181762954778,
+    0.8840195057033764
+   ]
+  },
+  "0.9": {
+   "assisted:fewshot_yoloe-26s-seg_tiles2_k3_b0.5_s0": {
+    "n_objects": 157,
+    "actions_per_object": 4.019108280254777,
+    "median_actions": 2,
+    "outcomes": {
+     "missed_clicked": 36,
+     "refined": 60,
+     "accepted": 35,
+     "missed_fallback": 9,
+     "clicked_instead": 15,
+     "fallback_polygon": 2
+    },
+    "saving_vs_manual_polygon": 0.5453890489913545
+   },
+   "assisted:zeroshot_yoloe-26s-seg_tiles2": {
+    "n_objects": 157,
+    "actions_per_object": 4.598726114649682,
+    "median_actions": 3,
+    "outcomes": {
+     "missed_clicked": 84,
+     "refined": 29,
+     "missed_fallback": 11,
+     "clicked_instead": 7,
+     "accepted": 26
+    },
+    "saving_vs_manual_polygon": 0.47982708933717577
+   },
+   "click_sam": {
+    "n_objects": 157,
+    "actions_per_object": 5.146496815286624,
+    "median_actions": 4,
+    "outcomes": {
+     "clicked": 146,
+     "fallback_polygon": 11
+    },
+    "saving_vs_manual_polygon": 0.41786743515850155,
+    "NoC": 4.987261146496815,
+    "failure_rate": 0.07006369426751592
+   },
+   "manual_box": {
+    "n_objects": 157,
+    "actions_per_object": 3.0,
+    "median_actions": 3,
+    "outcomes": {
+     "drawn": 157
+    },
+    "saving_vs_manual_polygon": 0.6606628242074928
+   },
+   "manual_polygon": {
+    "n_objects": 157,
+    "actions_per_object": 8.840764331210192,
+    "median_actions": 9,
+    "outcomes": {
+     "drawn": 157
+    },
+    "saving_vs_manual_polygon": 0.0
+   },
+   "miou_at_k": [
+    0.6549553664959153,
+    0.7689549234804429,
+    0.8286234416143555,
+    0.8590295129649341,
+    0.8716286497079978,
+    0.8686641102246754,
+    0.8794553102547766,
+    0.8854054192578458,
+    0.8900839851547798,
+    0.8928543592741006,
+    0.8944354940162323,
+    0.897529026701886,
+    0.8986285881285263,
+    0.9019795238753882,
+    0.8973712623561001,
+    0.9035200734598683,
+    0.9031174605277503,
+    0.9031436457909408,
+    0.9021829714566499,
+    0.9007330709546639
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+# Example label lists for other domains. Paste the lines of one block into "Paste a label list".
+
+# Street scenes
+car: a car on the road | a parked car
+pedestrian: a person walking | a pedestrian
+bicycle: a bicycle
+traffic light: a traffic light
+
+# Medical (endoscopy)
+polyp: polyp
+
+# Products on a shelf
+bottle: a bottle on a shelf
+box: a cardboard product box
+can: a can
+
+# Documents
+signature: a handwritten signature
+stamp: an ink stamp
+table: a table with rows and columns
+
+# Animals
+dog: a dog
+cat: a cat
+bird: a bird

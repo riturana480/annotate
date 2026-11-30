@@ -1,0 +1,41 @@
+{
+ "n_images": 150,
+ "n_gt": 157,
+ "n_det": 364,
+ "box_map": 0.5922924347992424,
+ "box_map50": 0.8633301493500842,
+ "box_map75": 0.6490867701206631,
+ "box_map_small": null,
+ "box_map_medium": 0.4392051006975293,
+ "box_map_large": 0.6203956279729967,
+ "box_mar100": 0.6866242038216562,
+ "box_per_class": {
+  "1": {
+   "ap": 0.5922924347992424,
+   "ap50": 0.8633301493500842
+  }
+ },
+ "mask_map": 0.6293932418515104,
+ "mask_map50": 0.87834988927245,
+ "mask_map75": 0.6962563288141635,
+ "mask_map_small": null,
+ "mask_map_medium": 0.5054381426344141,
+ "mask_map_large": 0.6522854799010421,
+ "mask_mar100": 0.7038216560509556,
+ "mask_per_class": {
+  "1": {
+   "ap": 0.6293932418515104,
+   "ap50": 0.87834988927245
+  }
+ },
+ "n_labelled": 100,
+ "n_train": 100,
+ "n_val": 50,
+ "train_seconds": 1067.3932604789734,
+ "epochs": 50,
+ "imgsz": 640,
+ "batch": 2,
+ "base": "yolo26s-seg.pt",
+ "dev_size": 50,
+ "name": "learner_yolo26s-seg_dev50_random_s0_n100"
+}

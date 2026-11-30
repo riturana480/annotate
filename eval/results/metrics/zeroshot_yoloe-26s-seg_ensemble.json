@@ -1,0 +1,81 @@
+{
+ "n_images": 150,
+ "n_gt": 404,
+ "n_det": 1317,
+ "box_map": 0.13632938882709197,
+ "box_map50": 0.1805571388665501,
+ "box_map75": 0.14493172298787327,
+ "box_map_small": 0.02445819581958196,
+ "box_map_medium": 0.09037957200515305,
+ "box_map_large": 0.2586486115758823,
+ "box_mar100": 0.29360664117677665,
+ "box_per_class": {
+  "1": {
+   "ap": 0.1813080751896655,
+   "ap50": 0.22492391747256318
+  },
+  "2": {
+   "ap": 0.18660619089153352,
+   "ap50": 0.23569142679904226
+  },
+  "3": {
+   "ap": 0.1873343186935622,
+   "ap50": 0.2533520506665307
+  },
+  "4": {
+   "ap": 0.16655786249868312,
+   "ap50": 0.24042616694926547
+  },
+  "5": {
+   "ap": 0.02978359013102036,
+   "ap50": 0.0511817642513359
+  },
+  "6": {
+   "ap": 0.06638629555808714,
+   "ap50": 0.07776750706056278
+  }
+ },
+ "mask_map": 0.1286792079427648,
+ "mask_map50": 0.17985783099008978,
+ "mask_map75": 0.1324619383102475,
+ "mask_map_small": 0.00408563177746346,
+ "mask_map_medium": 0.07198973761540117,
+ "mask_map_large": 0.25430576519131276,
+ "mask_mar100": 0.27279567595491955,
+ "mask_per_class": {
+  "1": {
+   "ap": 0.17543145375977034,
+   "ap50": 0.2287140176697858
+  },
+  "2": {
+   "ap": 0.1645358863831839,
+   "ap50": 0.22552786528525764
+  },
+  "3": {
+   "ap": 0.20123279721242726,
+   "ap50": 0.2533520506665307
+  },
+  "4": {
+   "ap": 0.15408269755274537,
+   "ap50": 0.25491842948596916
+  },
+  "5": {
+   "ap": 0.018412968191035457,
+   "ap50": 0.03765474963785972
+  },
+  "6": {
+   "ap": 0.05837944455742626,
+   "ap50": 0.07897987319513543
+  }
+ },
+ "seconds_per_image": 0.27305745919545493,
+ "prompts": [
+  "plastic bottle | glass bottle | crushed plastic bottle | bottle lying on the ground",
+  "bottle cap | plastic bottle cap | metal bottle cap | lid",
+  "drink can | aluminium can | crushed can | soda can",
+  "drink carton | cardboard box | piece of cardboard | paper cup",
+  "cigarette butt | cigarette | cigarette filter",
+  "plastic bag | snack wrapper | plastic film | crisp packet | candy wrapper"
+ ],
+ "name": "zeroshot_yoloe-26s-seg_ensemble"
+}

@@ -1,0 +1,7 @@
+# Paste into "New project -> Paste a label list". One class per line: name: what the AI should look for
+bottle: plastic or glass bottle
+bottle cap: bottle cap
+can: drink can
+carton: drink carton or paper box
+cigarette: cigarette butt
+plastic bag & wrapper: plastic bag or snack wrapper

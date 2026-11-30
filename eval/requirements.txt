@@ -1,0 +1,3 @@
+# evaluation extras on top of backend/requirements.txt
+matplotlib>=3.8
+scipy>=1.11
